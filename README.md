@@ -25,6 +25,7 @@
 | [0283-move-zeroes](https://github.com/Jayaprakash367/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [1046-last-stone-weight](https://github.com/Jayaprakash367/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jayaprakash367/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Jayaprakash367/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
@@ -138,6 +139,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/Jayaprakash367/LeetCode/tree/main/1603-design-parking-system/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -220,6 +222,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Jayaprakash367/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Jayaprakash367/LeetCode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Jayaprakash367/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +236,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Jayaprakash367/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/Jayaprakash367/LeetCode/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,4 +261,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Jayaprakash367/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
