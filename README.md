@@ -29,6 +29,7 @@
 | [1472-design-browser-history](https://github.com/Jayaprakash367/LeetCode/tree/main/1472-design-browser-history/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jayaprakash367/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Jayaprakash367/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jayaprakash367/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Jayaprakash367/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -114,6 +115,7 @@
 | [0125-valid-palindrome](https://github.com/Jayaprakash367/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Jayaprakash367/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0283-move-zeroes](https://github.com/Jayaprakash367/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Jayaprakash367/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -138,6 +140,7 @@
 | [0649-dota2-senate](https://github.com/Jayaprakash367/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [0709-to-lower-case](https://github.com/Jayaprakash367/LeetCode/tree/main/0709-to-lower-case/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/Jayaprakash367/LeetCode/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Jayaprakash367/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Design
