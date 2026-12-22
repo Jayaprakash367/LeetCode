@@ -59,6 +59,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Jayaprakash367/LeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0409-longest-palindrome](https://github.com/Jayaprakash367/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +72,7 @@
 | [0389-find-the-difference](https://github.com/Jayaprakash367/LeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Jayaprakash367/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +148,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Jayaprakash367/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +167,7 @@
 | [0229-majority-element-ii](https://github.com/Jayaprakash367/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1603-design-parking-system](https://github.com/Jayaprakash367/LeetCode/tree/main/1603-design-parking-system/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +224,7 @@
 | [0316-remove-duplicate-letters](https://github.com/Jayaprakash367/LeetCode/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0409-longest-palindrome](https://github.com/Jayaprakash367/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
 | [0649-dota2-senate](https://github.com/Jayaprakash367/LeetCode/tree/main/0649-dota2-senate/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
