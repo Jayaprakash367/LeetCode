@@ -100,6 +100,7 @@
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Jayaprakash367/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [3875-construct-uniform-parity-array-i](https://github.com/Jayaprakash367/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Jayaprakash367/LeetCode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Jayaprakash367/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +151,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Jayaprakash367/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Jayaprakash367/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,6 +163,7 @@
 | [0258-add-digits](https://github.com/Jayaprakash367/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [1603-design-parking-system](https://github.com/Jayaprakash367/LeetCode/tree/main/1603-design-parking-system/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Jayaprakash367/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
