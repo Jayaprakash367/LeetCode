@@ -32,6 +32,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jayaprakash367/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Jayaprakash367/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jayaprakash367/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Jayaprakash367/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -60,6 +61,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Jayaprakash367/LeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0409-longest-palindrome](https://github.com/Jayaprakash367/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -150,6 +152,7 @@
 | [0709-to-lower-case](https://github.com/Jayaprakash367/LeetCode/tree/main/0709-to-lower-case/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/Jayaprakash367/LeetCode/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Jayaprakash367/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -173,6 +176,7 @@
 | [0229-majority-element-ii](https://github.com/Jayaprakash367/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1603-design-parking-system](https://github.com/Jayaprakash367/LeetCode/tree/main/1603-design-parking-system/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
