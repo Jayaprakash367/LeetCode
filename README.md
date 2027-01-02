@@ -61,6 +61,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Jayaprakash367/LeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0409-longest-palindrome](https://github.com/Jayaprakash367/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jayaprakash367/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
@@ -152,6 +153,7 @@
 | [0649-dota2-senate](https://github.com/Jayaprakash367/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [0709-to-lower-case](https://github.com/Jayaprakash367/LeetCode/tree/main/0709-to-lower-case/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/Jayaprakash367/LeetCode/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jayaprakash367/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Jayaprakash367/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Jayaprakash367/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
